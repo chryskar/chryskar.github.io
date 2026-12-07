@@ -10,7 +10,7 @@ function JnJIntern() {
                 <span className="text-body m-3">
                     Over the summer of 2022, I was fortunate to complete an internship at Johnson & Johnson Robotics and Digital Solutions, under the mentorship of Michael Dermksian and the supervision of Douglas Spencer Maughan.
 
-                    <br/><br/>
+                    <br /><br />
                     During my internship, I designed, implemented, and evaluated a hard-stop handling method to prevent overloading in cable-driven continuum wrists.
                     The algorithm operated in the configuration-space, where a pair of admittance controllers calculated an appropriate set of position offsets for the two available degrees of freedom of the wrist.
                     Specifically, the following contributions were made:

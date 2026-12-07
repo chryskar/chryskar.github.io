@@ -13,6 +13,9 @@ import pizza_mortadela from "./img/pizza_mortadela.jpg"
 import ramen from "./img/ramen.jpg"
 import duck from "./img/thanksgiving_duck.jpg"
 import ducks from "./img/thanksgiving_ducks.jpg"
+import hoagies from "./img/hoagies.jpg"
+import cheesesteak_pizza from "./img/cheesesteak_pizza.jpg"
+import cheesesteak from "./img/cheesesteak.jpg"
 
 function Travel() {
     return (
@@ -49,6 +52,9 @@ function Travel() {
 
                     <img src={ramen} alt="Logo 2" className="section-logo m-2" style={{ maxHeight: '300px', width: 'auto', maxWidth: '100%' }} />
 
+                    <img src={hoagies} alt="Logo 2" className="section-logo m-2" style={{ maxHeight: '300px', width: 'auto', maxWidth: '100%' }} />
+                    <img src={cheesesteak_pizza} alt="Logo 2" className="section-logo m-2" style={{ maxHeight: '300px', width: 'auto', maxWidth: '100%' }} />
+                    <img src={cheesesteak} alt="Logo 2" className="section-logo m-2" style={{ maxHeight: '300px', width: 'auto', maxWidth: '100%' }} />
 
 
                 </div>

@@ -1,5 +1,5 @@
 import './Footer.css'
-import PdfCV from './CV_Karakasis_2024.pdf';  // Provide the correct path to your CV PDF file
+import PdfCV from './CV_Karakasis_2026.pdf';  // Provide the correct path to your CV PDF file
 import 'academicons/css/academicons.min.css';
 import '@fortawesome/fontawesome-free/css/all.min.css';
 
