@@ -60,14 +60,14 @@ function JnJIntern() {
                 <h3 className="fw-medium m-3">Awards</h3>
 
                 <span className="text-body m-3">
-                    Received the following awards: 
+                    Received the following awards:
                     <ul className="m-3">
                         <li className="mb-2">Silver Inspire Award: Q1 2025</li>
                         <li className="mb-2">Silver Inspire Award: Q2 2025</li>
                         <li className="mb-2">Bronze Inspire Award: Q3 2025</li>
                         <li className="mb-2">Silver Inspire Award: Q4 2025</li>
                         <li className="mb-2">Silver Inspire Award: Q2 2026</li>
-                    </ul>   
+                    </ul>
                 </span>
 
             </div>
